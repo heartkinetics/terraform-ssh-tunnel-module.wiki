@@ -1,7 +1,7 @@
 # Python Path
 
 A problem met using the module is that it doesn't seem to find Python, even if it is installed. To check if the module can find python the command 
-`which python` should return the path to the executable. If the return is empty, check if the same command with python2 ou python3 depending of the version you use. Then, creating a link shoud resolve the problem. 
+`which python` should return the path to the executable. If the return is empty, check if the same command with python2 ou python3 depending of the version you use. Then, creating a link shoud resolve the problem. example:
 `sudo ln -s /usr/local/bin/python3.9 /usr/bin/python`
 
 
